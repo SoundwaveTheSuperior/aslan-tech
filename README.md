@@ -92,3 +92,13 @@ curl -sS https://aslan-tech.onrender.com/api/external-products
 When the partner is unavailable, the external endpoint returns HTTP 503 with `{"message":"Pixel Store is temporarily unavailable."}`. Local products remain accessible.
 
 An authenticated administrator can send the example body above as JSON to `POST /api/products` (201), then update it with `PUT /api/products/{id}` (200). Both return a product object. Deleting it returns 204 with no body.
+
+## Storefront screenshots
+
+### Local database
+
+![Aslan Tech products with prices and stock](https://github.com/user-attachments/assets/69206504-f972-4f0c-9a6c-b0e60e558ee6)
+
+### Partner REST API
+
+![Pixel Store gaming gear displayed in Aslan Tech](https://github.com/user-attachments/assets/3f6c9a3e-c718-40ad-bd63-91f85b71dfc7)
